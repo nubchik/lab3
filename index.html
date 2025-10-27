@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фільми, які варто побачити!</title>
+  <link rel="icon" href="img/icon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu">
+    <a href="#home">Головна</a>
+    <a href="#flex">Постери фільмів</a>
+    <a href="#grid">Трейлери</a>
+    <a href="#feedback">Зв’язок</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>Крутецькі фільми</h2>
+      <p>Топ фільми, які варто подивитися!</p>
+    </div>
+    <div class="hero-image">
+    </div>
+  </section>
+
+  <div class="search-box">
+    <input type="search" placeholder="Пошук...">
+    <button>Шукати</button>
+  </div>
+
+  <main>
+    <section id="flex">
+      <h2 style="text-align:center;">Постери фільмів</h2>
+      <div class="flex-container">
+        <div class="flex-item">
+          <img src="img/greenmile.jpg" alt="Зелена Миля">
+          <h3>Зелена Миля</h3>
+        </div>
+        <div class="flex-item">
+          <img src="img/forestgamp.jpg" alt="Форест Гамп">
+          <h3>Форест Гамп</h3>
+        </div>
+        <div class="flex-item">
+          <img src="img/inter.jpg" alt="Інтерстеллар">
+          <h3>Інтерстеллар</h3>
+        </div>
+      </div>
+    </section>
+    <section id="grid">
+      <h2 style="text-align:center;">Трейлери до фільмів</h2>
+      <div class="grid-container">
+        <div class="grid-item">
+          <h3>Зелена Миля</h3>
+          <p>Для зйомок сцени страти електричним стільцем створили справжню копію “Олд Спаркі”.</p>
+        </div>
+        <div class="grid-item">
+          <h3>Форест Гамп</h3>
+          <p>Кожну сцену, де Форест біжить, Том Генкс зіграв сам — без дублерів.</p>
+        </div>
+        <div class="grid-item">
+          <h3>Інтерстеллар</h3>
+          <p>Фізик Кіп Торн був науковим консультантом фільму. Саме він допоміг створити реалістичну чорну діру.</p>
+        </div>
+      </div>
+    </section>
+    <section class="auth-feedback" id="feedback">
+      <div class="form-box">
+        <h2>Авторизація</h2>
+        <form>
+          <div class="input-group">
+            <label for="auth-email">Email</label>
+            <input type="email" id="auth-email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="input-group">
+            <label for="password">Пароль</label>
+            <input type="password" id="password" placeholder="Введіть пароль" required minlength="6">
+          </div>
+          <button type="submit" class="btn-form">Увійти</button>
+          <p class="hint">Немає акаунта? <a href="#">Зареєструватися</a></p>
+        </form>
+      </div>
+
+      <div class="form-box">
+        <h2>Зворотний зв’язок</h2>
+        <form>
+          <div class="input-group">
+            <label for="name">Ім’я</label>
+            <input type="text" id="name" placeholder="Ваше ім’я" required>
+          </div>
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="example@gmail.com" required>
+          </div>
+          <div class="input-group">
+            <label for="message">Повідомлення</label>
+            <textarea id="message" placeholder="Ваш відгук..." required></textarea>
+          </div>
+          <button type="submit" class="btn-form">Відправити</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Бужак</p>
+  </footer>
+
+</body>
+</html>
